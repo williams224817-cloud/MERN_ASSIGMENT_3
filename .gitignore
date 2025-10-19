@@ -15,5 +15,5 @@ yarn-error.log*
 Thumbs.db
 
 # Build/coverage (if any)
-dist/
-# Note: If your frontend build must be tracked, remove the above line.
+# Note: The provided frontend build in dist/ must be tracked for this assignment.
+# If you generate other build artifacts elsewhere, add them explicitly instead of ignoring dist/.
